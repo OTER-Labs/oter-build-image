@@ -87,3 +87,13 @@ full commit SHA and the job permissions are the minimum each job needs.
 ## License
 
 Apache-2.0, see `LICENSE`.
+
+## Releases
+
+| Version | Index digest (linux/amd64, linux/arm64) |
+|---|---|
+| v1.0.0 | `sha256:32d0235fd48dd9d7b89ec5bf156fbd29770ed59ceee9fbbd5ec33346e80d8f49` |
+
+```bash
+docker pull ghcr.io/oter-labs/oter-build-image@sha256:32d0235fd48dd9d7b89ec5bf156fbd29770ed59ceee9fbbd5ec33346e80d8f49
+```
